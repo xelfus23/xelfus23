@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://github.com/xelfus23.png" width="150" alt="Patrick John Medenilla" />
+<img src="https://github.com/xelfus23.png" width="180" alt="Patrick" />
 
-# Hi there, I'm Patrick John Medenilla 👋
-### Web Application Developer & QA Enthusiast
+# Hi there, I'm Patrick
+### Web and Mobile Application Developer
 
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://facebook.com/Patrick.John.Medenilla)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patrick.medenilla23@gmail.com)
@@ -13,16 +13,15 @@
 
 ---
 
-### 💫 About Me
-- 🎓 Pursuing a **Bachelor’s degree in Information Technology**, majoring in **Web Application Development**.
-- 💻 Focused on building clean, responsive web & mobile applications with a strong eye for **Quality Assurance**.
-- 🚀 Passionate about learning modern frameworks, refining UI/UX, and writing maintainable code.
+### About Me
+-  Pursuing a **Bachelor’s degree in Information Technology**, majoring in **Web Application Development**.
+-  Focused on building clean, responsive web & mobile applications with a strong eye for **Quality Assurance**.
+-  Passionate about learning modern frameworks, refining UI/UX, and writing maintainable code.
 
 ---
 
-### 💻 Tech Stack
+### My Tech Stack
 
-**Icons**
 <div data-importer="techs" align="left">
 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
@@ -46,11 +45,13 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
+  
 </div>
 
 <br/>
 
-**🎨 Frontend & Mobile**
+  **Frontend & Mobile**
+
 <div align="left">
   
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
@@ -64,10 +65,9 @@
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 
-</div>
+<br/>
 
-**⚙️ Backend, Databases & Scripting**
-<div align="left">
+**Backend, Databases & Scripting**
   
 ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
@@ -77,10 +77,9 @@
 ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase&logoColor=white)
 ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white)
   
-</div>
+<br/>
 
-**🛠️ Design & Tools**
-<div align="left">
+**Design & Tools**
   
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
 
@@ -88,23 +87,21 @@
 
 ---
 
-### 📈 Contribution Activity Graph
+### Contribution Activity Graph
 
-<div align="center">
-  <a href="https://github.com/xelfus23">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=xelfus23&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
-  </a>
+<div align="left">
+  <img src="https://raw.githubusercontent.com/xelfus23/xelfus23/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" height="200" />
 </div>
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
-<div align="center">
+<div align="left">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=xelfus23&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xelfus23&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
 </div>
 
-<div align="center">
+<div align="left">
   <img src="https://streak-stats.demolab.com?user=xelfus23&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
