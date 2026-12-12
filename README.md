@@ -7,14 +7,16 @@
 
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://facebook.com/Patrick.John.Medenilla)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patrick.medenilla23@gmail.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=xelfus23&color=7aa2f7&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/xelfus23)
   
 </div>
+
 ---
 
 ### 💫 About Me
-* 🎓 Pursuing a **Bachelor’s degree in Information Technology**, majoring in **Web Application Development**.
-* 💻 Focused on building clean, responsive web & mobile applications with a strong eye for **Quality Assurance**.
-* 🚀 Passionate about learning modern frameworks, refining UI/UX, and writing maintainable code.
+- 🎓 Pursuing a **Bachelor’s degree in Information Technology**, majoring in **Web Application Development**.
+- 💻 Focused on building clean, responsive web & mobile applications with a strong eye for **Quality Assurance**.
+- 🚀 Passionate about learning modern frameworks, refining UI/UX, and writing maintainable code.
 
 ---
 
@@ -78,9 +80,31 @@
 </div>
 
 **🛠️ Design & Tools**
-
 <div align="left">
   
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
 
+</div>
+
+---
+
+### 📈 Contribution Activity Graph
+
+<div align="center">
+  <a href="https://github.com/xelfus23">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=xelfus23&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+  </a>
+</div>
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=xelfus23&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xelfus23&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=xelfus23&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
