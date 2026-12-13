@@ -2,14 +2,23 @@
 <img src="./assets/github-banner.jpg" alt="Patrick John Medenila - Frontend Developer" width="100%" />
 </div>
 
-<div>
+[![Profile Views](https://komarev.com/ghpvc/?username=xelfus23&color=7aa2f7&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/xelfus23)
 
-### Connect with me:
-  
-  [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://facebook.com/Patrick.John.Medenilla)
-  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patrick.medenilla23@gmail.com)
-  [![Profile Views](https://komarev.com/ghpvc/?username=xelfus23&color=7aa2f7&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/xelfus23)
-  
+<div align="left">
+  <h3>Connect with me:</h3>
+
+  <a href="https://www.linkedin.com/in/YOUR-HANDLE">
+    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:patrick.medenilla23@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://facebook.com/Patrick.John.Medenilla">
+    <img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white" alt="Facebook" />
+  </a>
+  <a href="https://discord.com/users/YOUR_USER_ID">
+    <img src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
 </div>
 
 ---
