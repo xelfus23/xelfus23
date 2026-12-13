@@ -1,13 +1,12 @@
 <div align="center">
+<img src="./assets/github-banner.jpeg" alt="Patrick John Medenila - Frontend Developer" width="100%" />
+</div>
 
-<img src="https://github.com/xelfus23.png" width="180" alt="Patrick" />
-
-# Hi there, I'm Patrick
-### Web and Mobile App Developer
-
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://facebook.com/Patrick.John.Medenilla)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patrick.medenilla23@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=xelfus23&color=7aa2f7&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/xelfus23)
+<div>
+  
+  [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://facebook.com/Patrick.John.Medenilla)
+  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patrick.medenilla23@gmail.com)
+  [![Profile Views](https://komarev.com/ghpvc/?username=xelfus23&color=7aa2f7&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/xelfus23)
   
 </div>
 
