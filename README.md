@@ -2,8 +2,6 @@
 <img src="./assets/github-banner.jpg" alt="Patrick John Medenila - Frontend Developer" width="100%" />
 </div>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=xelfus23&color=7aa2f7&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/xelfus23)
-
 <div align="left">
   <h3>Connect with me:</h3>
 
