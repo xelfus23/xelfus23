@@ -1,8 +1,10 @@
 <div align="center">
-<img src="./assets/github-banner.jpeg" alt="Patrick John Medenila - Frontend Developer" width="100%" />
+<img src="./assets/github-banner.jpg" alt="Patrick John Medenila - Frontend Developer" width="100%" />
 </div>
 
 <div>
+
+### Connect with me:
   
   [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://facebook.com/Patrick.John.Medenilla)
   [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patrick.medenilla23@gmail.com)
