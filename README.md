@@ -45,16 +45,6 @@
 
 ---
 
-### Contribution Activity Graph
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xelfus23/xelfus23/output/github-contribution-grid-snake.svg#gh-dark-mode-only" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xelfus23/xelfus23/output/github-contribution-grid-snake.svg#gh-light-mode-only" />
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/xelfus23/xelfus23/output/github-contribution-grid-snake.svg" height="200" />
-</picture>
-
----
-
 ### GitHub Stats
 
 <div align="left">
